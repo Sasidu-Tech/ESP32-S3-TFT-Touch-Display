@@ -119,8 +119,8 @@ ESP32-S3-TFT-Touch-Display/
 │   └── Touch_Test.jpg
 │
 └── Documentation/
-    ├── Display_Configuration.md
-    └── ESP32-S3_TFT_Touch_Display_Documentation.pdf
+    ├── ESP32-S3_TFT_Touch_Display_Documentation.pdf
+     
 ```
 
 ## 🧪 Testing Modules
@@ -160,23 +160,7 @@ Each color is displayed for approximately two seconds.
 - Read X and Y coordinates.
 - Display touch information through Serial Monitor.
 
-## 📸 Project Gallery
 
-Add your actual hardware testing photographs here.
-
-| Display Test | Color Test | Touch Test |
-|---|---|---|
-| Add Photo | Add Photo | Add Photo |
-
-Example:
-
-```markdown
-<p align="center">
-  <img src="https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Display%20Test/Display(1).jpeg?raw=true" width="30%" alt="Display Test">
-  <img src="https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Color%20Test/color%20magenta.jpeg?raw=true" width="30%" alt="Color Test">
-  <img src="https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Touch%20Test/touch%20test(4).jpeg?raw=true" width="30%" alt="Touch Test">
-</p>
-```
 
 ## 📚 Documentation
 
