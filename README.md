@@ -176,7 +176,7 @@ Example:
   <img src="https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Color%20Test/color%20magenta.jpeg?raw=true" width="30%" alt="Color Test">
   <img src="https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Touch%20Test/touch%20test(4).jpeg?raw=true" width="30%" alt="Touch Test">
 </p>
-
+```
 
 ## 📚 Documentation
 
