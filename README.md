@@ -13,7 +13,7 @@
 
 <p align="center">
   <img src="images/https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Display%20Test/Display(1).jpeg?raw=true" width="30%" alt="Display Test">
-  <img src="images/https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Color%20Test/color%20magenta.jpeg?raw=true" width="30%" alt="Color Test">
+  <img src="images/https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Color%20Test/color%20green.jpeg width="30%" alt="Color Test">
   <img src="images/https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Touch%20Test/touch%20test(4).jpeg?raw=true" width="30%" alt="Touch Test">
 </p>
 
