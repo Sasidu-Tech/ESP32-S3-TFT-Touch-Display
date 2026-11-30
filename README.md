@@ -171,11 +171,11 @@ Add your actual hardware testing photographs here.
 Example:
 
 ```markdown
-![Display Test]("https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Display%20Test/Display(1).jpeg?raw=true")
+![Display Test](https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Display%20Test/Display(1).jpeg?raw=true)
 
-![Color Test]("images/https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Color%20Test/color%20magenta.jpeg?raw=true")
+![Color Test](images/https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Color%20Test/color%20magenta.jpeg?raw=true)
 
-![Touch Test]("https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Touch%20Test/touch%20test(4).jpeg?raw=true")
+![Touch Test](https://github.com/Sasidu-Tech/ESP32-S3-TFT-Touch-Display/blob/main/images/Touch%20Test/touch%20test(4).jpeg?raw=true)
 ```
 
 ## 📚 Documentation
