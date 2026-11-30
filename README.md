@@ -1,7 +1,4 @@
-# ESP32-S3-TFT-Touch-Display
-Initial setup, configuration and testing of a 2.8-inch ESP32-S3 TFT LCD Touch Display using Arduino IDE and LovyanGFX.
-
-# ESP32-S3 2.8-Inch TFT LCD Touch Display
+## ESP32-S3 2.8-Inch TFT LCD Touch Display
 
 <p align="center">
   <b>Initial Setup | Configuration | Display & Touch Testing</b>
@@ -13,6 +10,16 @@ Initial setup, configuration and testing of a 2.8-inch ESP32-S3 TFT LCD Touch Di
   <img src="https://img.shields.io/badge/IDE-Arduino-00979D?style=for-the-badge&logo=arduino" />
   <img src="https://img.shields.io/badge/Display-ILI9341-cyan?style=for-the-badge" />
 </p>
+
+
+
+
+<p align="center">
+  <b>Display Test</b> &nbsp;&nbsp;&nbsp;
+  <b>Color Test</b> &nbsp;&nbsp;&nbsp;
+  <b>Touch Test</b>
+</p>
+
 
 ## 📌 Project Overview
 
